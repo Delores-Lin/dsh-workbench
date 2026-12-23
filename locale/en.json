@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DSH Workbench",
+    "description": "Two DSH modules in one bundle: session-tasks (task_* session tools, Sideagent catalog, Sideagent permission gate/audit) and codex-paste-fold (paste-to-attachment, long-message fold, rewind withdraw, collapsed progress rows).",
+    "detail": "docs/DETAIL.md"
+  }
+}
